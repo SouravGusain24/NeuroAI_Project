@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NeuroAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>NeuroAI – Intelligent Neuropathy Detection System</h1>
+
+    <p class="description">
+        This system predicts neuropathic nerve damage severity using clinical biomarkers 
+        and EMG signal features with machine learning.
+    </p>
+
+   <div class="card">
+        <h2>Patient Information</h2>
+
+        <input type="number" id="age" placeholder="Age">
+        <input type="number" id="hba1c" placeholder="HbA1c Level">
+        <input type="number" id="fasting" placeholder="Fasting Blood Sugar">
+        <input type="number" id="pp" placeholder="Postprandial Blood Sugar">
+        <input type="number" id="ncv" placeholder="NCV (m/s)">
+
+        <p style="font-size: 13px; color: #666;">
+            Upload EMG File (Electromyography - CSV with 80 values)
+        </p>
+
+        <input type="file" id="file">
+
+        <button onclick="predict()">Analyze Neuropathy 🔬</button>
+    </div>
+
+    <div class="card result-card">
+        <h2>Prediction Result</h2>
+        <h3 id="result">---</h3>
+
+        <p class="note">
+            The system predicts severity based on combined clinical and EMG features, 
+            and results may vary depending on feature distribution.
+        </p>
+    </div>
+
+    <div class="info">
+
+        <h2>🧠 About Neuropathy</h2>
+        <p>
+            Neuropathy is a neurological disorder caused by damage to the peripheral nervous system, which is responsible for transmitting signals between the brain, spinal cord, and the rest of the body. It is most commonly associated with chronic conditions such as diabetes, where prolonged high blood glucose levels lead to nerve fiber damage. Patients with neuropathy often experience symptoms such as numbness, tingling sensations, burning pain, muscle weakness, and loss of coordination. If left undiagnosed or untreated, neuropathy can progress to severe stages, leading to permanent nerve damage and disability. Early detection and continuous monitoring are therefore essential to manage the condition effectively and improve patient quality of life.
+        </p>
+
+        <h2>⚡ EMG(Electromyograph)</h2>
+        <p>
+            Electromyography (EMG) is a diagnostic technique used to measure the electrical activity produced by skeletal muscles. It helps in evaluating the health of muscles and the nerve cells that control them (motor neurons). During an EMG test, electrodes are placed on the skin or inserted into the muscle to record electrical signals generated during muscle contraction and rest. Abnormal EMG patterns can indicate nerve dysfunction, muscle disorders, or problems in signal transmission. In the context of neuropathy detection, EMG features provide critical information about muscle response and nerve-muscle interaction, making it a valuable input for machine learning-based diagnostic systems.
+        </p>
+
+        <h2>⚡ NCV(Nerve Conduction Velocity)</h2>
+        <p>
+            Nerve Conduction Velocity (NCV) is a medical test that measures the speed at which electrical impulses travel through a nerve. It is widely used to assess the functional integrity of peripheral nerves. In this test, small electrical stimuli are applied to a nerve, and the response time is recorded. A reduced conduction velocity typically indicates nerve damage or demyelination, which are common in neuropathic conditions. NCV is especially useful in differentiating between mild, moderate, and severe nerve damage. When combined with EMG data, NCV provides a comprehensive understanding of both nerve signal transmission and muscle response.
+        </p>
+
+        <h2>🧬 Neuropathic nerve damage</h2>
+        <p>
+            Neuropathic nerve damage occurs when peripheral nerves are injured due to metabolic disorders, infections, toxins, or physical trauma. In diabetic neuropathy, elevated blood sugar levels damage the blood vessels that supply nerves, leading to reduced oxygen and nutrient delivery. This results in gradual degeneration of nerve fibers and impaired signal transmission. Neuropathic damage can affect sensory nerves (causing pain and numbness), motor nerves (causing muscle weakness), or autonomic nerves (affecting internal organs). The severity of nerve damage can vary from mild functional impairment to complete loss of nerve function. Accurate assessment of neuropathic damage is crucial for timely treatment and prevention of complications such as ulcers, infections, and mobility loss.
+        </p>
+
+        <h2>🧠 Neuropathy Severity Classification</h2>
+        <p>
+            Neuropathy can be broadly classified into different severity levels based on clinical symptoms, EMG signals, and NCV measurements. In the early (mild) stage, patients may experience slight tingling or discomfort with minimal nerve impairment. As the condition progresses to a moderate stage, symptoms become more noticeable, including persistent pain, reduced sensation, and partial loss of nerve function. In severe neuropathy, significant nerve damage occurs, leading to muscle atrophy, loss of reflexes, and serious functional limitations. Advanced AI-based systems, like this NeuroAI model, aim to classify neuropathy severity accurately by combining clinical biomarkers with EMG signal features, enabling better diagnosis and treatment planning.
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

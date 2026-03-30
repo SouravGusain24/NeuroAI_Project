@@ -1,0 +1,137 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+    color: #1a2b49;
+}
+
+/* CONTAINER */
+.container {
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* TITLE */
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPTION */
+.description {
+    color: #555;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 25px auto;
+    border-radius: 16px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.08);
+    width: 60%;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* INPUT */
+input {
+    display: block;
+    width: 85%;
+    margin: 12px auto;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(0,123,255,0.3);
+}
+
+/* FILE INPUT */
+input[type="file"] {
+    background: #f9fbfd;
+}
+
+/* BUTTON */
+button {
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #0056b3, #004099);
+}
+
+/* RESULT */
+.result-card {
+    background: #f9fbff;
+}
+
+.result-card h3 {
+    font-size: 26px;
+    color: #007bff;
+    margin-top: 10px;
+}
+
+/* NOTE */
+.note {
+    font-size: 13px;
+    color: #777;
+    margin-top: 10px;
+}
+
+/* INFO SECTION */
+.info {
+    text-align: left;
+    margin-top: 50px;
+    padding: 20px;
+}
+
+.info h2 {
+    margin-top: 20px;
+    color: #1a2b49;
+}
+
+.info p, .info li {
+    color: #444;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* SECTION DIVIDER */
+.info h2::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #007bff;
+    margin-top: 5px;
+}
